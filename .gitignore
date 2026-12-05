@@ -1,0 +1,35 @@
+# Secrets & environment files (NEVER commit)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite runtime databases
+*.sqlite
+*.db
+
+# macOS metadata
+.DS_Store
+
+# Mission 6 course lab files (kept locally only, not deployed)
+00_setup_check.py
+01_nodes_and_edges.py
+02_state.py
+03_conditional_routing.py
+04_cycles_and_loops.py
+05_parallel_execution.py
+06_checkpointing.py
+07_human_approval.py
+08_capstone_gradio_app.py
+0*.png
+graph_view.py
+models.py
+pyproject.toml
+uv.lock
+README.md
